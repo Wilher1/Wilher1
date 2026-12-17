@@ -6,7 +6,7 @@
 
 #
 
-Me chamo Wilher Mota, tenho 16 anos e moro em Diadema - SP. Atualmente curso Tecnico em Desenvolvimento de Sistemas na ETEC Juscelino Kubitschek. Sou apaixonado por tecnologia e venho me dedicando a aprender programação, lógica e desenvolvimento de sistemas no dia a dia do curso. Curto resolver problemas de forma objetiva e busco oportunidades para ganhar experiência e evoluir na área.
+Me chamo Wilher Mota, tenho 16 anos e moro em Diadema - SP. Atualmente curso Tecnico em Desenvolvimento de Sistemas na ETEC Juscelino Kubitschek. Amo tecnologia e venho me dedicando a aprender programação, lógica e desenvolvimento de sistemas no dia a dia do curso. Curto resolver problemas de forma objetiva e busco oportunidades para ganhar experiência e evoluir na área.
  
 #
 
